@@ -79,8 +79,8 @@
       .tags.on-color span { background: rgba(255,255,255,.18); color: #fff; }
       .chip {
         display: inline-flex; align-items: center; gap: 7px; border-radius: 999px;
-        padding: 6px 14px; font-size: .8rem; font-weight: 800; letter-spacing: .06em;
-        text-transform: uppercase;
+        padding: 6px 14px; font-size: .8rem; font-weight: 800; letter-spacing:0;
+        text-transform: none;
       }
 
       /* ---------- Navigasi pil kaca melayang ---------- */
@@ -137,8 +137,7 @@
         letter-spacing: -.035em; line-height: 1.04;
       }
       .hero h1 .grad {
-        background: linear-gradient(95deg, #00755f, #0891b2 55%, #2563eb);
-        -webkit-background-clip: text; background-clip: text; color: transparent;
+        color:var(--accent,#2563eb);
       }
       .hero .lede { margin: 0 0 30px; font-size: clamp(1.02rem, 1.8vw, 1.18rem); color: #274b58; max-width: 34em; }
       .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -268,8 +267,8 @@
       .work-body { padding: clamp(22px, 3vw, 32px); display: flex; flex-direction: column; gap: 0; flex: 1; }
       .work-body .meta {
         display: flex; justify-content: space-between; gap: 6px 18px; flex-wrap: wrap;
-        color: var(--ink-soft); font-weight: 700; letter-spacing: .1em;
-        text-transform: uppercase; font-size: .76rem; margin-bottom: 10px;
+        color: var(--ink-soft); font-weight: 700; letter-spacing:0;
+        text-transform: none; font-size: .76rem; margin-bottom: 10px;
       }
       .work-body h3 { margin: 0 0 10px; font-size: clamp(1.45rem, 2.8vw, 2rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.14; }
       .work-body p { margin: 0 0 18px; color: var(--ink-soft); }
@@ -301,7 +300,7 @@
       .more p { margin: 0; color: var(--ink-soft); }
       .more .kind {
         flex: none; background: rgba(242,168,29,.18); color: #92590a; border-radius: 999px;
-        padding: 5px 13px; font-size: .78rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+        padding: 5px 13px; font-size: .78rem; font-weight: 800; letter-spacing:0; text-transform: none;
       }
       .more .watch-links { margin-top: 15px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
       .more a.watch { font-weight: 700; text-decoration: none; color: var(--aqua-deep); }
@@ -326,7 +325,7 @@
         line-height: 1; letter-spacing: -.04em; opacity: .12; pointer-events: none;
       }
       .app .kind {
-        display: block; font-weight: 800; letter-spacing: .13em; text-transform: uppercase;
+        display: block; font-weight: 800; letter-spacing:0; text-transform: none;
         font-size: .76rem; margin-bottom: 9px; opacity: .8;
       }
       .app h3 { margin: 0 0 9px; font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
@@ -370,7 +369,7 @@
       .ai-card .kind {
         display: inline-block; background: rgba(45,212,191,.20); color: #5eead4;
         border-radius: 999px; padding: 5px 13px; font-size: .76rem; font-weight: 800;
-        letter-spacing: .12em; margin-bottom: 13px;
+        letter-spacing:0; margin-bottom: 13px;
       }
       .ai-card h3 { margin: 0 0 7px; font-size: 1.32rem; font-weight: 800; letter-spacing: -.02em; }
       .ai-card p { margin: 0; color: #b9d4d2; }
@@ -397,13 +396,13 @@
       .ba .handle::after {
         content: "◂ ▸"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
         background: #fff; color: #15211e; font-size: .72rem; font-weight: 800;
-        padding: 8px 7px; border-radius: 999px; letter-spacing: .05em; white-space: nowrap;
+        padding: 8px 7px; border-radius: 999px; letter-spacing:0; white-space: nowrap;
         box-shadow: 0 8px 20px rgba(0,0,0,.25);
       }
       .tag {
         position: absolute; top: 14px; z-index: 3; color: #fff;
         background: rgba(10,20,28,.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-        font-size: .75rem; font-weight: 800; letter-spacing: .1em; padding: 6px 13px;
+        font-size: .75rem; font-weight: 800; letter-spacing:0; padding: 6px 13px;
         border-radius: 999px; pointer-events: none;
       }
       .tag.before { left: 14px; } .tag.after { right: 14px; background: rgba(0,117,95,.75); }

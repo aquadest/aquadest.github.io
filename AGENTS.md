@@ -31,6 +31,9 @@ Push ke `main` = langsung terbit.
 
 ## Selesai kerja
 
+- Redesign besar: buat dulu sebagai varian, tunjukkan pratinjau/screenshot
+  ke pemilik, dan jangan commit/push sebelum pemilik menyetujui desainnya.
+  Versi lama harus tetap bisa dikembalikan (riwayat Git adalah backup-nya).
 - Pastikan `git diff --stat` hanya menunjukkan `portofolio/index.html`
   (dan `AGENTS.md` hanya bila memang diminta diubah).
 - Commit dengan pesan singkat berbahasa Indonesia, lalu push ke `main`.
